@@ -1,4 +1,4 @@
-# Documentation of project Hlasovani
+# Hlasovani docs
 
 ## Module docs
 * [Dowloader](downloader)
