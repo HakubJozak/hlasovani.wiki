@@ -2,4 +2,5 @@
 
 ## Module docs
 * [Dowloader](downloader)
+* [MultiIOLogger](multiIOLogger)
 
