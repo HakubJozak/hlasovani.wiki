@@ -2,7 +2,7 @@
 
 Multiple output logging can be realized through this module. See example for further explanation. 
 
-`
+```ruby
 #Load logger to your script
 require './multiIOLogger'
 
@@ -18,4 +18,4 @@ $LOG.debug("Processing file " + filename + " line #3 .")
 $LOG.warn("File " + filename + " is empty.")
 $LOG.error("Could not open file " + filename)
 
-`
+```
